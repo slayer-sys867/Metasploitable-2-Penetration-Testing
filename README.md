@@ -11,13 +11,15 @@ The purpose of this assignment is to understand network reconnaissance, service 
 
 2. Lab Environment
 
-Component| Description
-Attacker Machine| Kali Linux
-Target Machine| Metasploitable 2
-Virtualization| Oracle VirtualBox
-Network| Host-Only Network
-Assessment Tool| Nmap
-Framework| Metasploit
+The practical assessment was conducted using the following setup:
+
+- Attacker Machine: Kali Linux
+- Target Machine: Metasploitable 2
+- Virtualization: Oracle VirtualBox
+- Network: Host-Only Network
+- Assessment Tool: Nmap
+- Framework: Metasploit
+
 
 3. Project Objectives
 
